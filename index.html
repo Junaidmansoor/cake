@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <title>a birthday cake for you</title>
+  <meta name="description" content="A birthday cake with candles you can really blow out.">
+  <meta property="og:title" content="a birthday cake, made for you 🎂">
+  <meta property="og:description" content="Light the candles, make a wish and blow them out. Best with sound on.">
+  <meta name="theme-color" content="#0d0607">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Caveat+Brush&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="grain" aria-hidden="true"></div>
+
+  <main id="stage">
+    <canvas id="scene" aria-label="a painted birthday room with a cake"></canvas>
+
+    <div id="lyrics" aria-live="polite"></div>
+    <div id="hint" aria-live="polite"><div class="h-main"></div><div class="h-sub"></div></div>
+    <div id="tip"></div>
+
+    <div id="tag" class="tag" role="button" tabindex="0">
+      <div class="t-for">a birthday cake for</div>
+      <div class="t-name"></div>
+      <div class="t-from"></div>
+      <div class="t-cta">tap to come in</div>
+      <div class="t-sound">sound on. the mic is only used to blow out the candles — nothing is recorded.</div>
+    </div>
+
+    <div id="iab" hidden>
+      <p class="i-main">this app's browser can't hear you blow.</p>
+      <p class="i-sub">tap ••• or the share icon, then "open in browser" (Safari or Chrome) for the real thing.</p>
+      <div class="i-row"><button class="pbtn" id="iabCopy" type="button">copy link</button></div>
+    </div>
+
+    <div id="wish" hidden>
+      <p class="w-main">close your eyes.<br>make a wish.</p>
+      <button class="pbtn" id="wishBtn" type="button">wish made</button>
+      <p class="w-sub">then blow, right into your mic</p>
+    </div>
+
+    <div id="note" hidden>
+      <div class="n-paper">
+        <p class="n-text"></p>
+        <p class="n-sign"></p>
+      </div>
+      <div class="n-actions">
+        <button class="pbtn" id="againBtn" type="button">light it again</button>
+      </div>
+    </div>
+
+    <div id="blowbar" aria-hidden="true">
+      <div class="bb-track"><div class="bb-fill"></div><div class="bb-mark"></div></div>
+      <div class="bb-sus"><div></div></div>
+      <span class="bb-t">blow strength</span>
+    </div>
+    <button id="tapBlow" type="button">tap to blow</button>
+
+    <button id="mute" type="button" aria-label="toggle sound" hidden>♪</button>
+    <div id="debug" hidden></div>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/paint.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/mic.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
